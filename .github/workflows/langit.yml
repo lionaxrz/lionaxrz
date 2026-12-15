@@ -19,26 +19,45 @@ jobs:
           python3 - <<'EOF'
           import datetime as d
           h = (d.datetime.now(d.timezone.utc) + d.timedelta(hours=7)).hour
-          if 5 <= h < 11:
-              top, bot, orb, y, msg = "#5b86e5", "#ffd59e", "#fff3a0", 150, "Selamat pagi"
-          elif 11 <= h < 15:
-              top, bot, orb, y, msg = "#1e90ff", "#aee2ff", "#ffe600", 55, "Selamat siang"
-          elif 15 <= h < 18:
-              top, bot, orb, y, msg = "#3a1c71", "#ff8a5c", "#ffb347", 150, "Selamat sore"
+          night = h >= 18 or h < 5
+          if night:
+              top, bot, orb, msg = "#050520", "#2b1f6b", "#f4f4ff", "Selamat malam"
+          elif h < 11:
+              top, bot, orb, msg = "#5b86e5", "#ffd59e", "#fff3a0", "Selamat pagi"
+          elif h < 15:
+              top, bot, orb, msg = "#1e90ff", "#aee2ff", "#ffe600", "Selamat siang"
           else:
-              top, bot, orb, y, msg = "#050520", "#241b5c", "#f4f4ff", 55, "Selamat malam"
-          stars = ""
-          if h >= 18 or h < 5:
-              for i in range(40):
-                  stars += f'<circle class="s" cx="{(i*137)%800}" cy="{(i*53)%180}" r="{1+i%2}" fill="#fff" style="animation-delay:{i%7*0.3}s"/>'
+              top, bot, orb, msg = "#3a1c71", "#ff8a5c", "#ffb347", "Selamat sore"
+          css = """
+          .c{animation:jalan linear infinite}
+          .o{animation:denyut 1.5s ease-in-out infinite alternate}
+          .s{animation:kedip 1.6s ease-in-out infinite}
+          .m{animation:jatuh 4s linear infinite;opacity:0}
+          .n{animation:warna 2s steps(1) infinite}
+          @keyframes jalan{from{transform:translateX(-150px)}to{transform:translateX(950px)}}
+          @keyframes denyut{to{r:44px;opacity:.75}}
+          @keyframes kedip{50%{opacity:.1}}
+          @keyframes jatuh{0%{opacity:1;transform:translate(0,0)}30%,100%{opacity:0;transform:translate(-260px,130px)}}
+          @keyframes warna{0%{fill:#ffe600}25%{fill:#ff4fd8}50%{fill:#35e8ff}75%{fill:#7dff6a}}
+          """
+          art = f'<circle class="o" cx="690" cy="60" r="34" fill="{orb}"/>'
+          if night:
+              for i in range(50):
+                  art += f'<circle class="s" cx="{(i*137)%800}" cy="{(i*53)%180}" r="{1+i%2}" fill="#fff" style="animation-delay:{i%8*0.2}s"/>'
+              for x, y, t in [(500, 20, 0), (760, 50, 2)]:
+                  art += f'<line class="m" x1="{x}" y1="{y}" x2="{x+40}" y2="{y-20}" stroke="#fff" stroke-width="3" style="animation-delay:{t}s"/>'
+          else:
+              for i, (y, t) in enumerate([(45, 18), (95, 26), (30, 34)]):
+                  art += f'<g class="c" style="animation-duration:{t}s;animation-delay:-{i*9}s" fill="#fff" opacity=".85"><ellipse cx="60" cy="{y}" rx="55" ry="18"/><ellipse cx="50" cy="{y-12}" rx="28" ry="18"/></g>'
+              for i, y in enumerate([70, 90, 60]):
+                  art += f'<g class="c" style="animation-duration:12s;animation-delay:-{i*0.8}s"><path d="M0 {y} q8 -10 16 0 q8 -10 16 0" fill="none" stroke="#14103a" stroke-width="3"/></g>'
           svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
-          <style>.s{{animation:k 2s ease-in-out infinite}}.o{{animation:n 3s ease-in-out infinite alternate}}@keyframes k{{50%{{opacity:.1}}}}@keyframes n{{to{{transform:translateY(-10px)}}}}</style>
+          <style>{css}</style>
           <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{top}"/><stop offset="1" stop-color="{bot}"/></linearGradient></defs>
-          <rect width="800" height="240" rx="18" fill="url(#g)"/>{stars}
-          <circle class="o" cx="680" cy="{y}" r="34" fill="{orb}"/>
+          <rect width="800" height="240" rx="18" fill="url(#g)"/>{art}
           <path d="M0 200 Q200 150 400 200 T800 190 V222 Q800 240 782 240 H18 Q0 240 0 222Z" fill="#14103a"/>
-          <text x="400" y="115" font-family="monospace" font-size="60" font-weight="bold" fill="#fff" text-anchor="middle">LIONAXRZ</text>
-          <text x="400" y="155" font-family="monospace" font-size="22" fill="#fff" text-anchor="middle">{msg}</text>
+          <text class="n" x="400" y="120" font-family="monospace" font-size="64" font-weight="bold" fill="#ffe600" text-anchor="middle">LIONAXRZ</text>
+          <text x="400" y="160" font-family="monospace" font-size="22" fill="#fff" text-anchor="middle">{msg}</text>
           </svg>'''
           open("dist/langit.svg", "w").write(svg)
           EOF
