@@ -26,6 +26,32 @@
 
 <p><img src="https://komarev.com/ghpvc/?username=lionaxrz&color=ff4fd8&style=for-the-badge&label=PENGUNJUNG" alt="pengunjung"></p>
 
+<h3>🕹️ Misi rahasia: selamatkan server!</h3>
+<p>Server diserang bug. Kamu pilih apa?</p>
+
+<details>
+<summary>🚪 Masuk ruang server</summary>
+<p>Ada kabel merah dan kabel biru...</p>
+<details>
+<summary>🔴 Potong kabel merah</summary>
+<p>💥 BOOM! Itu kabel WiFi. Game over.</p>
+</details>
+<details>
+<summary>🔵 Potong kabel biru</summary>
+<p>✅ Server selamat! Kamu dapat gelar <b>Pahlawan Ngoding</b> 🏆</p>
+</details>
+</details>
+
+<details>
+<summary>☕ Bikin kopi dulu</summary>
+<p>Pas balik, bug-nya hilang sendiri. Gak ada yang tahu kenapa. 👻</p>
+</details>
+
+<details>
+<summary>🤫 Jangan diklik</summary>
+<p>Dibilangin jangan diklik 😆 Follow dulu sebagai hukumannya.</p>
+</details>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="wave">
 
 </div>
