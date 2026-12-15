@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+<style>
+.n{font:900 64px 'Courier New',monospace;text-anchor:middle;fill:#ffe600;animation:warna 2.4s steps(1) infinite}
+.s{font:700 20px 'Courier New',monospace;text-anchor:middle;fill:#fff;animation:kedip 1s steps(1) infinite}
+.b{fill:#fff;animation:kedip 1.8s ease-in-out infinite}
+@keyframes warna{0%{fill:#ffe600}25%{fill:#ff4fd8}50%{fill:#35e8ff}75%{fill:#7dff6a}}
+@keyframes kedip{50%{opacity:0}}
+</style>
+<rect width="800" height="220" rx="18" fill="#14103a"/>
+<circle class="b" cx="60" cy="40" r="3"/>
+<circle class="b" cx="260" cy="30" r="2" style="animation-delay:.9s"/>
+<circle class="b" cx="560" cy="35" r="3" style="animation-delay:1.3s"/>
+<circle class="b" cx="160" cy="180" r="2" style="animation-delay:.4s"/>
+<circle class="b" cx="680" cy="175" r="2" style="animation-delay:.7s"/>
+<text class="n" x="400" y="120">LIONAXRZ</text>
+<text class="s" x="400" y="170">PRESS START</text>
+</svg>
