@@ -22,6 +22,8 @@
   <a href="mailto:ihsanriyandajulio@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+<p><img src="https://komarev.com/ghpvc/?username=lionaxrz&color=ff4fd8&style=for-the-badge&label=PENGUNJUNG" alt="pengunjung"></p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="wave">
 
 </div>
