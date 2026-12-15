@@ -1,5 +1,6 @@
 <div align="center">
 
+<img src="./name.svg" alt="lionaxrz" width="100%">
 <img src="https://raw.githubusercontent.com/lionaxrz/lionaxrz/langit/langit.svg" width="100%" alt="langit">
 
 <img src="./terminal.svg" alt="terminal" width="100%">
