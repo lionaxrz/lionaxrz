@@ -2,6 +2,8 @@
 
 <img src="./name.svg" alt="lionaxrz" width="100%">
 
+<img src="./terminal.svg" alt="terminal" width="100%">
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=800&color=FF4FD8&center=true&vCenter=true&width=600&lines=Halo%2C+selamat+datang!;Aku+suka+ngoding;Lagi+belajar+hal+baru" alt="typing">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" alt="skill">
