@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 210" width="800" height="210">
+<style>
+text{font:18px 'Courier New',monospace;fill:#7dff6a;opacity:0;animation:muncul 8s infinite}
+.b{animation-name:b}.c{animation-name:c}.d{animation-name:d}
+@keyframes muncul{5%,95%{opacity:1}100%{opacity:0}}
+@keyframes b{0%,20%{opacity:0}25%,95%{opacity:1}100%{opacity:0}}
+@keyframes c{0%,40%{opacity:0}45%,95%{opacity:1}100%{opacity:0}}
+@keyframes d{0%,60%{opacity:0}65%,95%{opacity:1}100%{opacity:0}}
+</style>
+<rect width="800" height="210" rx="14" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="22" r="7" fill="#ff5f56"/>
+<circle cx="48" cy="22" r="7" fill="#ffbd2e"/>
+<circle cx="72" cy="22" r="7" fill="#27c93f"/>
+<text x="24" y="70">$ whoami</text>
+<text class="b" x="24" y="105">lionaxrz</text>
+<text class="c" x="24" y="140">$ ./mulai_ngoding.sh</text>
+<text class="d" x="24" y="175">Loading skill... [##########] 100%</text>
+</svg>
