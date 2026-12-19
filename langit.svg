@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
+<style>
+.c{animation:jalan linear infinite}
+.o{animation:denyut 1.5s ease-in-out infinite alternate}
+.s{animation:kedip 1.6s ease-in-out infinite}
+.m{animation:jatuh 4s linear infinite;opacity:0}
+.n{animation:warna 2s steps(1) infinite}
+@keyframes jalan{from{transform:translateX(-150px)}to{transform:translateX(950px)}}
+@keyframes denyut{to{r:44px;opacity:.75}}
+@keyframes kedip{50%{opacity:.1}}
+@keyframes jatuh{0%{opacity:1;transform:translate(0,0)}30%,100%{opacity:0;transform:translate(-260px,130px)}}
+@keyframes warna{0%{fill:#ffe600}25%{fill:#ff4fd8}50%{fill:#35e8ff}75%{fill:#7dff6a}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1c71"/><stop offset="1" stop-color="#ff8a5c"/></linearGradient></defs>
+<rect width="800" height="240" rx="18" fill="url(#g)"/><circle class="o" cx="690" cy="60" r="34" fill="#ffb347"/><g class="c" style="animation-duration:18s;animation-delay:-0s" fill="#fff" opacity=".85"><ellipse cx="60" cy="45" rx="55" ry="18"/><ellipse cx="50" cy="33" rx="28" ry="18"/></g><g class="c" style="animation-duration:26s;animation-delay:-9s" fill="#fff" opacity=".85"><ellipse cx="60" cy="95" rx="55" ry="18"/><ellipse cx="50" cy="83" rx="28" ry="18"/></g><g class="c" style="animation-duration:34s;animation-delay:-18s" fill="#fff" opacity=".85"><ellipse cx="60" cy="30" rx="55" ry="18"/><ellipse cx="50" cy="18" rx="28" ry="18"/></g><g class="c" style="animation-duration:12s;animation-delay:-0.0s"><path d="M0 70 q8 -10 16 0 q8 -10 16 0" fill="none" stroke="#14103a" stroke-width="3"/></g><g class="c" style="animation-duration:12s;animation-delay:-0.8s"><path d="M0 90 q8 -10 16 0 q8 -10 16 0" fill="none" stroke="#14103a" stroke-width="3"/></g><g class="c" style="animation-duration:12s;animation-delay:-1.6s"><path d="M0 60 q8 -10 16 0 q8 -10 16 0" fill="none" stroke="#14103a" stroke-width="3"/></g>
+<path d="M0 200 Q200 150 400 200 T800 190 V222 Q800 240 782 240 H18 Q0 240 0 222Z" fill="#14103a"/>
+<text class="n" x="400" y="120" font-family="monospace" font-size="64" font-weight="bold" fill="#ffe600" text-anchor="middle">LIONAXRZ</text>
+<text x="400" y="160" font-family="monospace" font-size="22" fill="#fff" text-anchor="middle">Selamat sore</text>
+</svg>
